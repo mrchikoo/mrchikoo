@@ -26,6 +26,7 @@ M.Sc. Artificial Intelligence student at BTU Cottbus-Senftenberg · based in Ber
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**rag-eval-harness**](https://github.com/mrchikoo/rag-eval-harness) | Hybrid RAG (BM25 + FAISS + cross-encoder rerank) with a reproducible eval suite: retrieval quality on BEIR, answer accuracy and hallucination rate on HotpotQA, latency, bootstrap confidence intervals and calibrated LLM judges. Fully local (Ollama), no API keys. Finding: rerankers hurt on BEIR but help multi-hop QA. | Python, FAISS, bm25s, RAGAS, Arize Phoenix, Ollama |
 | [**Ghenghis-Khan**](https://github.com/mrchikoo/Ghenghis-Khan) | Fully local PDF and document toolkit for macOS: convert, merge, remove pages, splice, compress. Nothing leaves your machine. | Python, PyQt6, pypdf, Ghostscript, LibreOffice |
 | [**iPhoneOS-1-Emulation-iPhone-2G**](https://github.com/mrchikoo/iPhoneOS-1-Emulation-iPhone-2G) | Research project adding Wi-Fi to a 2007 iPhone OS 1 WebAssembly emulator: SDIO and Wi-Fi card model patches, network relay, browser proxy. Builds on Kelindi's [2007.mobile](https://2007.mobile/). | Python, WebAssembly (WAT), JavaScript |
 | [**Sign-Language-to-speech-TPP-FPP-**](https://github.com/mrchikoo/Sign-Language-to-speech-TPP-FPP-) | Real-time Indian Sign Language recognition with spoken output; basis of the IEEE paper. | TensorFlow, MediaPipe, Transformer / CNN / LSTM |
